@@ -38,6 +38,20 @@
         width="1956"
       />
     </p>
+
+    <section class="downloads" aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">For the press</h2>
+      <ul>
+        <li>
+          <a download href="/downloads/tyrannosatan-logo.png">Download logo</a>
+          <span class="file-info">PNG, transparent, 2058 × 1354 px</span>
+        </li>
+        <li>
+          <a download href="/downloads/tyrannosatan-band-photos.zip">Download band photos (high resolution)</a>
+          <span class="file-info">ZIP with 2 photos, 6.7 MB</span>
+        </li>
+      </ul>
+    </section>
   </main-layout>
 </template>
 
@@ -86,6 +100,31 @@ export default {
   margin: 2.5rem 0 0;
   max-width: none;
   padding: 0.5rem;
+}
+
+.downloads ul {
+  border-bottom: 1px solid var(--rule);
+  list-style: none;
+  margin: 0;
+  max-width: 36rem;
+  padding: 0;
+}
+
+.downloads li {
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  padding: 0.65rem 0;
+}
+
+.downloads a {
+  font-size: 1.15rem;
+  padding: 0.2rem 0;
+}
+
+.file-info {
+  color: var(--faded);
+  font-style: italic;
 }
 
 .photo img {
