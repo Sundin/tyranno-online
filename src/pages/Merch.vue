@@ -27,7 +27,6 @@
           <strong>{{ product.name }}</strong>
           <span>{{ product.type }}</span>
         </span>
-        <span class="shop-arrow" aria-hidden="true">↗</span>
       </a>
     </div>
 
@@ -90,7 +89,7 @@ import { products } from '../merch/products.js';
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
-  padding: 0.85rem 2rem 0 0;
+  padding: 0.85rem 0 0;
 }
 
 .product-copy strong {
@@ -110,14 +109,6 @@ import { products } from '../merch/products.js';
   text-transform: uppercase;
 }
 
-.shop-arrow {
-  bottom: 0.2rem;
-  color: var(--link-color);
-  font-size: 1.3rem;
-  line-height: 1;
-  position: absolute;
-  right: 0.25rem;
-}
 
 .store-link { margin: 3rem 0 0; }
 </style>
