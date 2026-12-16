@@ -3,13 +3,13 @@
     <span class="mark">Tyrannosatan</span>
     <nav aria-label="Elsewhere" class="elsewhere">
       <a href="https://tyrannosatan.bandcamp.com/" rel="noopener" target="_blank">Bandcamp</a>
+      <a href="https://www.instagram.com/tyrannosatan666/" rel="noopener" target="_blank">Instagram</a>
+      <a href="https://www.facebook.com/share/154PxRUtijz/" rel="noopener" target="_blank">Facebook</a>
       <a
         href="https://www.jawbreaker.se/?s=tyrannosatan&amp;post_type=product"
         rel="noopener"
         target="_blank"
       >Jawbreaker Records</a>
-      <a href="/press_kit.zip">Press kit</a>
-      <a href="/feed.xml">RSS</a>
     </nav>
   </footer>
 </template>
