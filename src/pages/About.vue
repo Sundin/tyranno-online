@@ -22,20 +22,22 @@
       <img
         alt="Tyrannosatan standing outside a cemetery mausoleum"
         decoding="async"
-        height="3264"
+        height="1600"
         loading="lazy"
+        sizes="(max-width: 1300px) 100vw, 1150px"
         src="../assets/tyrannosatan-cemetery-band.jpg"
-        width="4896"
+        srcset="../assets/tyrannosatan-cemetery-band-1200.jpg 1200w, ../assets/tyrannosatan-cemetery-band.jpg 2400w"
+        width="2400"
       />
     </p>
     <p class="photo">
       <img
         alt="Tyrannosatan performing live in front of a raised-fist crowd"
         decoding="async"
-        height="1392"
+        height="1139"
         loading="lazy"
-        src="../assets/tyranno_live.png"
-        width="1956"
+        src="../assets/tyranno_live.jpg"
+        width="1600"
       />
     </p>
 

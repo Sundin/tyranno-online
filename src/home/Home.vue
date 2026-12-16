@@ -7,9 +7,11 @@
         class="band-photo"
         decoding="async"
         fetchpriority="high"
-        height="4896"
+        height="2700"
+        sizes="(max-width: 1300px) 100vw, 1150px"
         src="../assets/tyrannosatan-cemetery-portrait.jpg"
-        width="3264"
+        srcset="../assets/tyrannosatan-cemetery-portrait-900.jpg 900w, ../assets/tyrannosatan-cemetery-portrait.jpg 1800w"
+        width="1800"
       />
     </figure>
   </main-layout>

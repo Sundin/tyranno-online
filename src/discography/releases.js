@@ -1,5 +1,5 @@
 import babylonsSkrackCover from '../assets/babylons-skrack-cover.avif';
-import katakombernasKakofoniCover from '../assets/tyrannosatan katakombernas kakofoni.png';
+import katakombernasKakofoniCover from '../assets/katakombernas-kakofoni-cover.avif';
 import triumviratCover from '../assets/triumvirat-cover.jpg';
 
 export const releases = [
@@ -53,8 +53,8 @@ export const releases = [
     date: '26 February 2022',
     kind: 'Full-length album',
     cover: katakombernasKakofoniCover,
-    coverWidth: 1172,
-    coverHeight: 1171,
+    coverWidth: 700,
+    coverHeight: 700,
     summary: "Tyrannosatan's ripping debut LP.",
     detailKicker: "2022 · Tyrannosatan's ripping debut LP.",
     description: 'A furious attack of old-school metal that tears through heavy, black, speed, thrash and early death metal without submitting to a single style.',
