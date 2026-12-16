@@ -2,14 +2,14 @@
   <main-layout>
     <h1>Upcoming Rituals</h1>
     <p v-if="upcoming.length === 0" class="section-kicker">No rituals announced.</p>
-    <div v-for="gig in upcoming" :key="gig.date">
-      <gig-entry :item="gig" :pastgig="false"></gig-entry>
-    </div>
+    <ul v-else class="gig-list">
+      <gig-entry v-for="gig in upcoming" :key="gig.date" :item="gig" :pastgig="false"></gig-entry>
+    </ul>
     <hr />
     <h1>Past Rituals</h1>
-    <div v-for="gig in past" :key="gig.date">
-      <gig-entry :item="gig" :pastgig="true"></gig-entry>
-    </div>
+    <ul class="gig-list">
+      <gig-entry v-for="gig in past" :key="gig.date" :item="gig" :pastgig="true"></gig-entry>
+    </ul>
   </main-layout>
 </template>
 
@@ -57,3 +57,13 @@ const gigs = [
 
 const { upcoming, past } = partitionEvents(gigs);
 </script>
+
+<style scoped>
+.gig-list {
+  border-bottom: 1px solid var(--rule);
+  list-style: none;
+  margin: 0;
+  max-width: 48rem;
+  padding: 0;
+}
+</style>

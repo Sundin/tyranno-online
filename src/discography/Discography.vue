@@ -36,66 +36,67 @@ import { releases } from './releases';
 </script>
 
 <style scoped>
-.page-intro { margin: 0 auto 2.5rem; }
+.page-intro { margin: 0 0 2.5rem; }
 
-.release-meta {
-  color: #9a8f88;
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
+.page-intro .section-kicker { margin-bottom: 0; }
 
 .release-grid {
   display: grid;
-  gap: 2.25rem 1.5rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  text-align: left;
+  gap: 3rem 2.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
 }
 
 .release-card {
-  color: var(--text-color);
+  color: var(--bone);
   display: flex;
   flex-direction: column;
+  gap: 0.35rem;
   text-decoration: none;
 }
 
 .cover-frame {
-  background: #090707;
-  border: 1px solid rgba(190, 60, 8, 0.55);
-  box-shadow: 0 0 0 7px rgba(65, 0, 0, 0.25);
+  background: #000;
+  border: 3px double var(--frame);
   display: block;
-  margin: 7px 7px 1.15rem;
+  margin-bottom: 0.85rem;
   overflow: hidden;
+  padding: 0.4rem;
 }
 
 .cover-frame img {
   aspect-ratio: 1;
   display: block;
   object-fit: cover;
-  transition: filter 160ms ease, transform 160ms ease;
+  transition: filter 200ms ease-out, transform 200ms ease-out;
   width: 100%;
 }
 
 .release-card:hover .cover-frame img,
 .release-card:focus-visible .cover-frame img {
-  filter: contrast(1.08) saturate(1.08);
-  transform: scale(1.015);
+  filter: contrast(1.08) saturate(1.1);
+  transform: scale(1.02);
+}
+
+.release-meta {
+  color: #9a8f88;
+  font-family: var(--font-caps);
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
 }
 
 .release-title {
-  font-size: clamp(1.25rem, 3vw, 1.7rem);
-  font-weight: bold;
-  line-height: 1.15;
-  margin: 0.35rem 0;
+  color: var(--text-color);
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.4vw, 2.4rem);
+  line-height: 1;
 }
+
+.release-card:hover .release-title { color: var(--link-color); }
 
 .release-summary {
-  color: #b9afa8;
-  font-size: 0.82rem;
-  line-height: 1.45;
-}
-
-@media screen and (max-width: 620px) {
-  .release-grid { grid-template-columns: 1fr; }
+  color: var(--bone);
+  font-style: italic;
+  line-height: 1.5;
 }
 </style>

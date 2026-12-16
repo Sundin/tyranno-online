@@ -88,7 +88,7 @@ test('the homepage and about page divide the cemetery band photos', async () => 
   assert.match(about, /tyrannosatan-cemetery-band\.jpg/);
   assert.doesNotMatch(about, /Tyrannosatan_Band\.jpg/);
   assert.match(about, /deadly power trio hailing from Goatenburg, Sweden/);
-  assert.match(about, /ancient evil, forbidden magic, cosmic horror and war/);
+  assert.match(about, /ancient evil, forbidden magic, cosmic horror and the terrible creatures that roam the\s+frozen realm of Svartheim\./);
   assert.match(about, /<h1>Members<\/h1>/);
   assert.match(about, /Nattsvart – Guitars & Hellish Howls/);
   assert.doesNotMatch(about, /G\.G\. Nattsvart/);
