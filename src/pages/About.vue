@@ -6,7 +6,7 @@
       Tyrannosatan is a deadly power trio hailing from Goatenburg, Sweden. Their music is
       authentic and true metal, with influences ranging across black, speed, thrash, death, doom
       and traditional heavy metal – sprinkled with doses of Scandinavian folk music, kraut and
-      psychadelic rock. All the lyrics are sung in their native Swedish mother tongue and revolve
+      psychedelic rock. All the lyrics are sung in their native Swedish mother tongue and revolve
       around ancient evil, forbidden magic, cosmic horror and the terrible creatures that roam the
       frozen realm of Svartheim.
     </p>
