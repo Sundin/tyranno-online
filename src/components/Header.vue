@@ -1,90 +1,87 @@
 <template>
   <header class="header">
+    <v-link class="brand" href="/" aria-label="Tyrannosatan home">
+      <img alt="Tyrannosatan" class="logo" src="../assets/logo.png">
+    </v-link>
     <nav class="navbar" aria-label="Main navigation">
-      <div class="links left">
-        <v-link href="/discography">Releases</v-link>
-        <v-link href="/tour">Rituals</v-link>
-      </div>
-      <v-link class="brand" href="/" aria-label="Tyrannosatan home">
-        <img alt="Tyrannosatan" class="logo" src="../assets/logo.png">
-      </v-link>
-      <div class="links right">
-        <v-link href="/merch">Merch</v-link>
-        <v-link href="/about">About</v-link>
-      </div>
+      <v-link href="/discography" :class="{ active: inDiscography }"><span class="numeral" aria-hidden="true">I</span>Releases</v-link>
+      <v-link href="/tour"><span class="numeral" aria-hidden="true">II</span>Rituals</v-link>
+      <v-link href="/merch"><span class="numeral" aria-hidden="true">III</span>Merch</v-link>
+      <v-link href="/about"><span class="numeral" aria-hidden="true">IV</span>About</v-link>
     </nav>
   </header>
 </template>
 
 <script setup>
+import { computed } from 'vue';
+import { useRoute } from 'vue-router';
 import VLink from './VLink.vue';
+
+const route = useRoute();
+const inDiscography = computed(() => route.path.startsWith('/discography'));
 </script>
 
 <style scoped>
-.header { padding: 0.75rem 1rem 0; }
-
-.navbar {
+.header {
   align-items: center;
-  display: grid;
-  grid-template-columns: 1fr minmax(230px, 390px) 1fr;
-  margin: 0 auto;
-  max-width: 980px;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  justify-content: space-between;
+  padding: 1rem 0;
 }
 
-.brand { line-height: 0; }
+.brand {
+  display: block;
+  line-height: 0;
+}
 
 .logo {
   display: block;
-  margin: auto;
-  max-height: 300px;
-  object-fit: contain;
-  padding: 0.5rem;
-  width: 100%;
+  filter: drop-shadow(0 0 1.25rem rgba(196, 34, 26, 0.3));
+  width: clamp(130px, 16vw, 190px);
 }
 
-.links {
+.navbar {
   display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
+  flex-wrap: wrap;
+  font-family: var(--font-caps);
+  font-size: 1.3rem;
+  gap: 0 2rem;
 }
 
-.left { align-items: flex-end; }
-.right { align-items: flex-start; }
+.navbar :deep(a) {
+  border-bottom: 1px solid transparent;
+  color: var(--bone);
+  padding: 0.55rem 0;
+  text-decoration: none;
+  transition: color 150ms ease-out, border-color 150ms ease-out;
+}
 
-.links :deep(a) {
+.navbar :deep(a:hover) { color: var(--bone-bright); }
+
+.navbar :deep(a.active) {
+  border-bottom-color: var(--text-color);
+  color: var(--bone-bright);
+}
+
+.numeral {
   color: var(--text-color);
-  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
-  font-size: clamp(1.7rem, 4vw, 2.5rem);
-  line-height: 1.15;
-  padding: 0 0.75rem;
+  margin-right: 0.4em;
 }
-
-.links :deep(a.active) { color: var(--link-color); }
-.links :deep(a:hover) { color: var(--hover-color); }
 
 @media screen and (max-width: 620px) {
-  .navbar { grid-template-columns: 1fr 1fr; }
+  .header { flex-direction: column; align-items: flex-start; }
 
-  .brand {
-    grid-column: 1 / -1;
-    grid-row: 1;
+  .navbar {
+    flex-wrap: nowrap;
+    font-size: 0.95rem;
+    gap: 0 0.75rem;
+    justify-content: space-between;
+    width: 100%;
   }
 
-  .logo {
-    max-height: 220px;
-    width: min(82vw, 350px);
-  }
-
-  .links {
-    align-items: center;
-    flex-direction: column;
-    gap: 0;
-    justify-content: center;
-  }
-
-  .links :deep(a) {
-    font-size: clamp(1.35rem, 7vw, 2rem);
-    padding: 0.35rem;
-  }
+  .numeral { margin-right: 0.2em; }
 }
 </style>

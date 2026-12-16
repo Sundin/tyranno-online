@@ -10,7 +10,7 @@ const shopBase = 'https://www.jawbreaker.se/product/';
 
 export const products = [
   {
-    name: 'Babylons Skräck T-Shirt',
+    name: 'Babylons Skräck T‑Shirt',
     type: 'T-shirt',
     image: babylonsShirt,
     url: `${shopBase}tyrannosatan-babylons-skrack-t-shirt/`,
@@ -34,7 +34,7 @@ export const products = [
     url: `${shopBase}tyrannosatan-pin/`,
   },
   {
-    name: 'Tyrannosatan Logo T-Shirt',
+    name: 'Tyrannosatan Logo T‑Shirt',
     type: 'T-shirt',
     image: logoShirt,
     url: `${shopBase}tyrannosatan-logo-t-shirt/`,
