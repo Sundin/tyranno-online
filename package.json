@@ -20,7 +20,7 @@
     "@fontsource/im-fell-english-sc": "^5.3.1",
     "@fontsource/noto-sans-runic": "^5.3.1",
     "@fontsource/unifrakturmaguntia": "^5.3.1",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "vue": "^3.5.46",
     "vue-router": "^5.5.3"
   },
